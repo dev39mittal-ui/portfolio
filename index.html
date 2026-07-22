@@ -834,6 +834,49 @@
     line-height: 1.6;
   }
 
+  .myntra-episode-video {
+    position: relative;
+    aspect-ratio: 9 / 16;
+    max-height: 460px;
+    background: #000;
+    overflow: hidden;
+  }
+  .myntra-episode-video iframe {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%; border: 0;
+  }
+  .myntra-episode-video .myntra-episode-num {
+    position: absolute; top: 0.7rem; left: 0.8rem; z-index: 2;
+    color: #fff; padding: 0.15rem 0.5rem;
+    background: rgba(0,0,0,0.55); border-radius: 8px;
+    backdrop-filter: blur(4px);
+  }
+  .myntra-episode-sb {
+    display: block;
+    margin: 0 1.15rem 1.15rem;
+    border: 1px solid rgba(17,17,17,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    background: #14110e;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .myntra-episode-sb:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(17,17,17,0.18);
+  }
+  .myntra-episode-sb img { display: block; width: 100%; height: auto; }
+  .myntra-episode-sb-label {
+    display: block;
+    padding: 0.55rem 0.8rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #e4b23c;
+  }
+
   .myntra-ref-card {
     min-height: 258px;
     display: grid;
@@ -2698,7 +2741,6 @@
 </style>
 </head>
 <body>
-<!-- V8 EDIT NOTES: TEDx section planned for editorial collage, horizontal gallery, premium metrics, local thumbnails support. -->
  
 <!-- NAV -->
 <nav>
@@ -2815,16 +2857,16 @@
         </div>
         <div class="myntra-episodes">
           <article class="myntra-episode-card">
-            <div class="myntra-episode-visual" style="--episode-bg: radial-gradient(circle at 26% 22%, rgba(255,180,0,0.72), transparent 20%), linear-gradient(135deg, #111111, #25151b 48%, #ff3f6c);"><span class="myntra-episode-num">EP 01</span><span class="myntra-episode-icon"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span></div>
-            <div class="myntra-episode-body"><h4>Concert Guy</h4><p>Knows every ticket drop. Lives on BookMyShow. Uses GA, VIP, Barricade, Phase 1, F2F. Plans outfits around concerts.</p></div>
+            <div class="myntra-episode-video"><iframe src="https://www.youtube.com/embed/GkADpz1-z9s" title="The Community Founder" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="myntra-episode-num">EP 01</span></div>
+            <div class="myntra-episode-body"><h4>The Community Founder</h4><p>A gym-shorts “founder” storms a luxury store to teach the seller marketing — then whips out his phone and films a reel mid-argument. Decides who’s worthy in one second.</p></div><a class="myntra-episode-sb" href="storyboard-community-founder.jpg" target="_blank" rel="noopener"><img src="storyboard-community-founder.jpg" alt="Director’s Cut Storyboard — The Community Founder" loading="lazy"><span class="myntra-episode-sb-label">↗ Director’s Cut Storyboard</span></a>
           </article>
           <article class="myntra-episode-card">
-            <div class="myntra-episode-visual" style="--episode-bg: radial-gradient(circle at 76% 20%, rgba(255,255,255,0.7), transparent 18%), linear-gradient(135deg, #1c2224, #65797d 55%, #111111);"><span class="myntra-episode-num">EP 02</span><span class="myntra-episode-icon"><svg viewBox="0 0 24 24"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg></span></div>
-            <div class="myntra-episode-body"><h4>Fast Fashion Transition</h4><p>Before: normal everyday clothing. After: luxury fit. The humour: people's reactions.</p></div>
+            <div class="myntra-episode-video"><iframe src="https://www.youtube.com/embed/vC9kdqfCdWk" title="Father’s Day" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="myntra-episode-num">EP 02</span></div>
+            <div class="myntra-episode-body"><h4>Father’s Day</h4><p>Father’s Day, Myntra Luxe style — the same absurd luxury lens, turned on dads.</p></div>
           </article>
           <article class="myntra-episode-card">
-            <div class="myntra-episode-visual" style="--episode-bg: radial-gradient(circle at 44% 42%, rgba(255,255,255,0.25), transparent 24%), linear-gradient(135deg, #050505, #1a1a1a 58%, #000000);"><span class="myntra-episode-num">EP 03</span><span class="myntra-episode-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span></div>
-            <div class="myntra-episode-body"><h4>Character Universe</h4><p>The LinkedIn Guy · The Sneakerhead · The Airport Fit Guy · The First Salary Employee · The Run Club Person.</p></div>
+            <div class="myntra-episode-video"><iframe src="https://www.youtube.com/embed/eXBp3EPDL2o" title="The Games Founder" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><span class="myntra-episode-num">EP 03</span></div>
+            <div class="myntra-episode-body"><h4>The Games Founder</h4><p>A delusional game-dev “founder” pitches “GTA V but Mumbai” and a playable-gods game — powered by MLM redeem points and pure buzzwords. Everything’s still in “ideation phase.”</p></div><a class="myntra-episode-sb" href="storyboard-games-founder.jpg" target="_blank" rel="noopener"><img src="storyboard-games-founder.jpg" alt="Director’s Cut Storyboard — The Games Founder" loading="lazy"><span class="myntra-episode-sb-label">↗ Director’s Cut Storyboard</span></a>
           </article>
         </div>
         <div class="myntra-section-head">
